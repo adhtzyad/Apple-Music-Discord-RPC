@@ -1,0 +1,5 @@
+.env
+*.log
+cover_cache.json
+__pycache__/
+*.pyc
